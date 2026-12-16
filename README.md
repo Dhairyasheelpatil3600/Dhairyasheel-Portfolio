@@ -1,0 +1,1 @@
+Static portfolio. Upload index.html and assets folder to a static hosting service. Research metadata supplied by user; DOI not independently verified. Original resume included. No project repository URLs were supplied.
